@@ -1,0 +1,13 @@
+{
+  "version": "0.6.27",
+  "force": true,
+  "notes": "What's new:\n• New game: Hungry Snakes 🐛 against the computer or with friends over a hotspot\n• Backgammon: matches to 3, 5, 10, 15 or 20 points, gammons count double, a smarter computer and a golden Faravahar\n• Pick your color or side: the host first, then everyone else\n• Drop out of a room and come back: you take your seat back from the computer\n• Tanks: play together, a nuke after 3 guns, your tank grows with every star and keeps its power into the next stage\n• Slingshot: real physics, breaking sounds and limited fruit\n• Bird hunt: doubles and triples, faster birds; Ballz: the wall comes down every turn; Breakout is easier to control",
+  "url": "https://raw.githubusercontent.com/us-crypto/nostalgiq-updates/apk/nostalgiq-0.6.27.apk",
+  "play": "",
+  "apple": "",
+  "stores": {},
+  "billing": {
+    "prices": {}
+  },
+  "cloud": ""
+}
