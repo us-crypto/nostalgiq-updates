@@ -9,5 +9,5 @@
   "billing": {
     "prices": {}
   },
-  "cloud": ""
+  "cloud": "https://nostalgiq.mavericksmithapps.workers.dev"
 }
