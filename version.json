@@ -1,8 +1,8 @@
 {
-  "version": "0.6.28",
+  "version": "0.6.29",
   "force": true,
-  "notes": "What's new:\n• A new calm, elegant look\n• Backgammon: start with High or Low, big scores by the names, clear counters for checkers off and on the bar\n• Tanks: every star powers you up, 3 stars make a gun, 3 guns a nuclear tank; a computer teammate; shots and best player\n• Weekly ranking: change your name any time\n• Bird Hunt, Breakout and Falling Blocks get faster every level; Bird Hunt has night stages 🌙\n• New looks for Word Wheel and Ludo; every extra real word gives +10 ⭐; a daily challenge",
-  "url": "https://raw.githubusercontent.com/us-crypto/nostalgiq-updates/apk/nostalgiq-0.6.28.apk",
+  "notes": "Test version 0.6.29:\n• Slingshot: a 40% wider view, a new fortress every time, and every fruit has a power (🍋 dash, 🍊 split, 🍍 blast, 🥥 stone-breaker)\n• Chess: a lone king gives 15 moves to mate, stalemating a lone king wins, two lone kings draw\n• Backgammon: a real middle bar; the winner of each round starts the next\n• Tanks: bigger, varied maps, iron in 4 pieces, unlimited gifts, a real nuke blast, upgrades stay, more enemy tanks\n• New game: Bombi 💣 — drop bombs, blow up crates and monsters; alone or with a friend\n• New game: Tofangi 🔫 — run, jump, shoot and take the fortress; alone or with a friend",
+  "url": "https://raw.githubusercontent.com/us-crypto/nostalgiq-updates/apk/nostalgiq-0.6.29.apk",
   "play": "",
   "apple": "",
   "stores": {},
